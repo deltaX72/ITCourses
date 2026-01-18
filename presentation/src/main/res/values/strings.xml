@@ -1,0 +1,36 @@
+<resources>
+    <string name="login_header">Вход</string>
+    <string name="favorites_header">Избранное</string>
+
+    <string name="email_label">Email</string>
+    <string name="password_label">Пароль</string>
+    <string name="no_account_label">"Нет аккаунта? "</string>
+
+    <string name="email_placeholder">example@gmail.com</string>
+    <string name="password_placeholder">Введите пароль</string>
+    <string name="search_bar_placeholder">Search courses...</string>
+
+    <string name="login_button">Вход</string>
+    <string name="registration_button">Регистрация</string>
+    <string name="forgot_password_button">Забыл пароль</string>
+
+    <string name="bottom_navigation_bar_item_home">Главная</string>
+    <string name="bottom_navigation_bar_item_favorites">Избранное</string>
+    <string name="bottom_navigation_bar_item_account">Аккаунт</string>
+
+    <string name="screen_name_none">None</string>
+    <string name="screen_name_authorization">Authorization</string>
+    <string name="screen_name_home">Home</string>
+    <string name="screen_name_favorites">Favorites</string>
+    <string name="screen_name_account">Account</string>
+
+    <string name="course_price_text">%1$s ₽</string>
+    <string name="more_details_text">Подробнее</string>
+
+    <string name="date_formatter_pattern">yyyy-MM-dd</string>
+    <string name="formatted_date_pattern">dd MMMM yyyy</string>
+
+    <string name="language_code">ru</string>
+    <string name="country_code">RU</string>
+    <string name="sort_by_date_of_addition_text">По дате добавления</string>
+</resources>

@@ -17,7 +17,7 @@
         android:theme="@style/Theme.ITCourses">
 
         <activity
-            android:name=".MainActivity"
+            android:name="com.deltax72.presentation.MainActivity"
             android:exported="true"
             android:theme="@style/Theme.ITCourses">
             <intent-filter>
@@ -27,5 +27,4 @@
             </intent-filter>
         </activity>
     </application>
-
 </manifest>
